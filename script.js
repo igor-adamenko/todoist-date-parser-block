@@ -4,6 +4,8 @@
 // @version      1.0
 // @description  It just removes date enhancement from 7xx update.
 // @author       Igor Adamenko (igoradamenko.com)
+// @downloadURL  https://raw.githubusercontent.com/igoradamenko/todoist-date-parser-block/master/script.js
+// @include 	 http*://*todoist.com/app*
 // ==/UserScript==
 
 /*
